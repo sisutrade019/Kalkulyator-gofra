@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Калькулятор веса бумаги</title>
+  </head>
+  <body>
+    <main class="card">
+      <h1>Вес бумаги</h1>
+
+      <label>Длина, см
+        <input id="length" type="number" inputmode="decimal" min="0" step="any" placeholder="например, 100" />
+      </label>
+
+      <label>Ширина, см
+        <input id="width" type="number" inputmode="decimal" min="0" step="any" placeholder="например, 70" />
+      </label>
+
+      <label>Плотность бумаги, г/м²
+        <input id="gsm" type="number" inputmode="decimal" min="0" step="any" placeholder="например, 80" />
+      </label>
+
+      <label>Количество листов
+        <input id="qty" type="number" inputmode="numeric" min="1" step="1" value="1" />
+      </label>
+
+      <div class="result">
+        <div>Вес 1 листа: <b id="one">—</b></div>
+        <div>Общий вес: <b id="total">—</b></div>
+      </div>
+    </main>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
